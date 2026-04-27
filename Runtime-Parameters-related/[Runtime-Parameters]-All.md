@@ -295,7 +295,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [OPT__OUTPUT_BASEPS](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_BASEPS)                            |               0 |            None |            None | output the base-level power spectrum [0] |
 | [OPT__OUTPUT_CC_MAG](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_CC_MAG)                            |               1 |            None |            None | output **cell-centered** magnetic field (necessary for yt analysis) [1] ##MHD ONLY## |
 | [OPT__OUTPUT_CS](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_CS)                                    |               0 |            None |            None | output sound speed [0] ##HYDRO ONLY## |
-| [OPT__OUTPUT_DIVMAG](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_DIVMAG)                            |               0 |            None |            None | output |divergence(B)*dh/|B|| [0] ##MHD ONLY## |
+| [OPT__OUTPUT_DIVMAG](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_DIVMAG)                            |               0 |            None |            None | output \|divergence(B)*dh/\|B\|\| [0] ##MHD ONLY## |
 | [OPT__OUTPUT_DIVVEL](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_DIVVEL)                            |               0 |            None |            None | output divergence(velocity) [0] ##HYDRO ONLY## |
 | [OPT__OUTPUT_ENTHALPY](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_ENTHALPY)                        |               1 |            None |            None | output reduced enthalpy [1] ##SRHD ONLY## |
 | [OPT__OUTPUT_ENTR](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_ENTR)                                |               0 |            None |            None | output gas entropy [0] ##HYDRO ONLY## |
