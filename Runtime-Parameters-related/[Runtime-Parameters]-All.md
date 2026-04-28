@@ -16,6 +16,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # A
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [ANGMOM_ORIGIN_X](%5BRuntime-Parameters%5D-Miscellaneous#ANGMOM_ORIGIN_X)                            |            -1.0 |            None |            None | x coordinate of the origin for angular momentum (<0=auto -> BoxCenter) [-1.0] |
 | [ANGMOM_ORIGIN_Y](%5BRuntime-Parameters%5D-Miscellaneous#ANGMOM_ORIGIN_Y)                            |            -1.0 |            None |            None | y coordinate of the origin for angular momentum (<0=auto -> BoxCenter) [-1.0] |
 | [ANGMOM_ORIGIN_Z](%5BRuntime-Parameters%5D-Miscellaneous#ANGMOM_ORIGIN_Z)                            |            -1.0 |            None |            None | z coordinate of the origin for angular momentum (<0=auto -> BoxCenter) [-1.0] |
@@ -31,11 +32,13 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # B
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [BOX_SIZE](%5BRuntime-Parameters%5D-General#BOX_SIZE)                                                |            -1.0 | 2.22507386e-308 |            None | box size along the longest side (in Mpc/h if COMOVING is adopted) |
 
 # C
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [CHE_GPU_NPGROUP](%5BRuntime-Parameters%5D-GPU#CHE_GPU_NPGROUP)                                      |              -1 |            None |            None | number of patch groups sent into the CPU/GPU Grackle solver (<=0=auto) [-1] |
 | [COM_CEN_X](%5BRuntime-Parameters%5D-Miscellaneous#COM_CEN_X)                                        |            -1.0 |            None |            None | x coordinate as an initial guess for determining center of mass (if one of COM_CEN_X/Y/Z < 0 -> peak density position x) [-1.0] |
 | [COM_CEN_Y](%5BRuntime-Parameters%5D-Miscellaneous#COM_CEN_Y)                                        |            -1.0 |            None |            None | y coordinate as an initial guess for determining center of mass (if one of COM_CEN_X/Y/Z < 0 -> peak density position y) [-1.0] |
@@ -51,6 +54,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # D
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [DT__CR_DIFFUSION](%5BRuntime-Parameters%5D-Timestep#DT__CR_DIFFUSION)                               |          3.0e-1 |             0.0 |            None | dt criterion: cosmic-ray diffusion CFL factor [0.3] ##CR_DIFFUSION only## |
 | [DT__FLUID](%5BRuntime-Parameters%5D-Timestep#DT__FLUID)                                             |            -1.0 |            None |            None | dt criterion: fluid solver CFL factor (<0=auto) [-1.0] |
 | [DT__FLUID_INIT](%5BRuntime-Parameters%5D-Timestep#DT__FLUID_INIT)                                   |            -1.0 |            None |            None | dt criterion: DT__FLUID at the first step (<0=auto) [-1.0] |
@@ -74,6 +78,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # E
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | ELBDM_BASE_SPECTRAL                                                                                  |               0 |            None |            None | adopt the spectral method to evolve base-level wave function (must enable SUPPORT_FFTW) [0] |
 | ELBDM_FIRST_WAVE_LEVEL                                                                               |              -1 |               1 |            None | level at which to switch to the wave solver (must >=1) [-1] ##ELBDM_HYBRID ONLY## |
 | ELBDM_LAMBDA                                                                                         |             1.0 |            None |            None | quartic self-interaction coefficient [1.0] ##QUARTIC_SELF_INTERACTION ONLY## |
@@ -102,6 +107,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # F
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [FB_LEVEL](%5BRuntime-Parameters%5D-Feedback#FB_LEVEL)                                               |              -1 |            None |       TOP_LEVEL | AMR level to apply feedback (must be MAX_LEVEL for now; <0=auto -> MAX_LEVEL) [-1] |
 | [FB_RSEED](%5BRuntime-Parameters%5D-Feedback#FB_RSEED)                                               |             456 |               0 |            None | random seed [456] |
 | [FB_SNE](%5BRuntime-Parameters%5D-Feedback#FB_SNE)                                                   |               0 |            None |            None | supernova explosion feedback [0] |
@@ -120,6 +126,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # G
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [GAMMA](%5BRuntime-Parameters%5D-Hydro#GAMMA)                                                        |          Depend |          Depend |          Depend | ratio of specific heats (i.e., adiabatic index) [5.0/3.0] ##EOS_GAMMA ONLY## |
 | [GAMMA_CR](%5BRuntime-Parameters%5D-Hydro#GAMMA_CR)                                                  |         4.0/3.0 |             1.0 |            None | effective adiabatic index of cosmic rays [4.0/3.0] |
 | [GFUNC_COEFF0](%5BRuntime-Parameters%5D-Gravity#GFUNC_COEFF0)                                        |            -1.0 |            None |            None | Green's function coefficient at the origin for the isolated BC (<0=auto) [-1.0] |
@@ -147,11 +154,13 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # H
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [HUBBLE0](%5BRuntime-Parameters%5D-Cosmology#HUBBLE0)                                                |            -1.0 | 2.22507386e-308 |             1.0 | dimensionless Hubble parameter (currently only for converting ELBDM_MASS to code units) |
 
 # I
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [INIT_DUMPID](%5BRuntime-Parameters%5D-Outputs#INIT_DUMPID)                                          |              -1 |            None |            None | set the first dump ID (<0=auto) [-1] |
 | [INIT_SUBSAMPLING_NCELL](%5BRuntime-Parameters%5D-Initial-Conditions#INIT_SUBSAMPLING_NCELL)         |               0 |               0 |            None | perform sub-sampling during initialization: (0=off, >0=# of sub-sampling cells) [0] |
 | [INT_MONO_COEFF](%5BRuntime-Parameters%5D-Interpolation#INT_MONO_COEFF)                              |             2.0 |             1.0 |             4.0 | coefficient for ensuring the interpolation monotonicity (1.0~4.0) [2.0] |
@@ -162,6 +171,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # J
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [JEANS_MIN_PRES](%5BRuntime-Parameters%5D-Hydro#JEANS_MIN_PRES)                                      |               0 |            None |            None | minimum pressure estimated from the Jeans length [0] ##HYDRO/MHD and GRAVITY ONLY## |
 | [JEANS_MIN_PRES_LEVEL](%5BRuntime-Parameters%5D-Hydro#JEANS_MIN_PRES_LEVEL)                          |              -1 |            None |        NLEVEL-1 | for JEANS_MIN_PRES; ensure Jeans length is resolved by JEANS_MIN_PRES_NCELL*dh[JEANS_MIN_PRES_LEVEL] (<0=auto -> MAX_LEVEL) [-1] |
 | [JEANS_MIN_PRES_NCELL](%5BRuntime-Parameters%5D-Hydro#JEANS_MIN_PRES_NCELL)                          |               4 |               1 |            None | for JEANS_MIN_PRES; see JEANS_MIN_PRES_LEVEL [4] |
@@ -169,12 +179,14 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # L
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [LB_INPUT__PAR_WEIGHT](%5BRuntime-Parameters%5D-MPI-and-OpenMP#LB_INPUT__PAR_WEIGHT)                 |             0.0 |             0.0 |            None | load-balance weighting of one particle over one cell [0.0] |
 | [LB_INPUT__WLI_MAX](%5BRuntime-Parameters%5D-MPI-and-OpenMP#LB_INPUT__WLI_MAX)                       |             0.1 |             0.0 |            None | weighted-load-imbalance (WLI) threshold for redistributing all patches [0.1] |
 
 # M
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [MAX_LEVEL](%5BRuntime-Parameters%5D-Refinement#MAX_LEVEL)                                           |       TOP_LEVEL |               0 |       TOP_LEVEL | maximum refinement level (0~NLEVEL-1) [NLEVEL-1] |
 | [MG_MAX_ITER](%5BRuntime-Parameters%5D-Gravity#MG_MAX_ITER)                                          |              -1 |            None |            None | maximum number of iterations in multigrid: (<0=auto) [-1] |
 | [MG_NPOST_SMOOTH](%5BRuntime-Parameters%5D-Gravity#MG_NPOST_SMOOTH)                                  |              -1 |            None |            None | number of post-smoothing steps in multigrid: (<0=auto) [-1] |
@@ -194,6 +206,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # N
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [NEWTON_G](%5BRuntime-Parameters%5D-Gravity#NEWTON_G)                                                |            -1.0 |            None |            None | gravitational constant (will be overwritten if OPT__UNIT or COMOVING is on) |
 | [NX0_TOT_X](%5BRuntime-Parameters%5D-General#NX0_TOT_X)                                              |              -1 |             PS2 |            None | number of base-level cells along x |
 | [NX0_TOT_Y](%5BRuntime-Parameters%5D-General#NX0_TOT_Y)                                              |              -1 |             PS2 |            None | number of base-level cells along y |
@@ -202,6 +215,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # O
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [OMEGA_M0](%5BRuntime-Parameters%5D-Cosmology#OMEGA_M0)                                              |            -1.0 |             0.0 |             1.0 | omega matter at the present time |
 | [OMP_NTHREAD](%5BRuntime-Parameters%5D-MPI-and-OpenMP#OMP_NTHREAD)                                   |              -1 |            None |            None | number of OpenMP threads (<=0=auto) [-1] ##OPENMP ONLY## |
 | [OPT__1ST_FLUX_CORR](%5BRuntime-Parameters%5D-Hydro#OPT__1ST_FLUX_CORR)                              |              -1 |            None |               2 | correct unphysical results (defined by MIN_DENS/PRES) by the 1st-order fluxes: (<0=auto, 0=off, 1=3D, 2=3D+1D) [-1] ##MHM/MHM_RP/CTU ONLY## |
@@ -295,7 +309,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [OPT__OUTPUT_BASEPS](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_BASEPS)                            |               0 |            None |            None | output the base-level power spectrum [0] |
 | [OPT__OUTPUT_CC_MAG](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_CC_MAG)                            |               1 |            None |            None | output **cell-centered** magnetic field (necessary for yt analysis) [1] ##MHD ONLY## |
 | [OPT__OUTPUT_CS](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_CS)                                    |               0 |            None |            None | output sound speed [0] ##HYDRO ONLY## |
-| [OPT__OUTPUT_DIVMAG](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_DIVMAG)                            |               0 |            None |            None | output \|divergence(B)*dh/\|B\|\| [0] ##MHD ONLY## |
+| [OPT__OUTPUT_DIVMAG](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_DIVMAG)                            |               0 |            None |            None | output |divergence(B)*dh/|B|| [0] ##MHD ONLY## |
 | [OPT__OUTPUT_DIVVEL](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_DIVVEL)                            |               0 |            None |            None | output divergence(velocity) [0] ##HYDRO ONLY## |
 | [OPT__OUTPUT_ENTHALPY](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_ENTHALPY)                        |               1 |            None |            None | output reduced enthalpy [1] ##SRHD ONLY## |
 | [OPT__OUTPUT_ENTR](%5BRuntime-Parameters%5D-Outputs#OPT__OUTPUT_ENTR)                                |               0 |            None |            None | output gas entropy [0] ##HYDRO ONLY## |
@@ -369,6 +383,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # P
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [PAR_IC_FLOAT8](%5BRuntime-Parameters%5D-Particles#PAR_IC_FLOAT8)                                    |              -1 |            None |               1 | floating-point precision for PAR_IC (<0: default, 0: single, 1: double) [default: same as FLOAT8_PAR] |
 | [PAR_IC_FORMAT](%5BRuntime-Parameters%5D-Particles#PAR_IC_FORMAT)                                    | PAR_IC_FORMAT_ATT_ID |               1 |               2 | data format of PAR_IC: (1=[attribute][id], 2=[id][attribute]; row-major) [1] |
 | [PAR_IC_INT8](%5BRuntime-Parameters%5D-Particles#PAR_IC_INT8)                                        |              -1 |            None |               1 | integer width for PAR_IC (<0: default, 0: 32-bit, 1: 64-bit) [default: same as INT8_PAR] |
@@ -389,6 +404,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # R
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [REFINE_NLEVEL](%5BRuntime-Parameters%5D-Refinement#REFINE_NLEVEL)                                   |               1 |               1 |            None | number of new AMR levels to be created at once during refinement [1] |
 | [REGRID_COUNT](%5BRuntime-Parameters%5D-Refinement#REGRID_COUNT)                                     |               4 |               1 |            None | refine every REGRID_COUNT sub-step [4] |
 | [RESTART_LOAD_NRANK](%5BRuntime-Parameters%5D-Initial-Conditions#RESTART_LOAD_NRANK)                 |               1 |               1 |            None | number of parallel I/O (i.e., number of MPI ranks) for restart [1] |
@@ -396,6 +412,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # S
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [SF_CREATE_STAR_DET_RANDOM](%5BRuntime-Parameters%5D-Star-Formation#SF_CREATE_STAR_DET_RANDOM)       |              -1 |            None |            None | make random numbers deterministic (i.e., independent of OpenMP and MPI, <0=auto) [-1] |
 | [SF_CREATE_STAR_MASS_EFF](%5BRuntime-Parameters%5D-Star-Formation#SF_CREATE_STAR_MASS_EFF)           |          1.0e-2 | 2.22507386e-308 |             1.0 | Gas-to-star mass conversion efficiency [1.0e-2] |
 | [SF_CREATE_STAR_MAX_STAR_MFRAC](%5BRuntime-Parameters%5D-Star-Formation#SF_CREATE_STAR_MAX_STAR_MFRAC) |             0.5 | 2.22507386e-308 |             1.0 | maximum gas mass fraction allowed to convert to stars per substep [0.5] |
@@ -418,11 +435,13 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # T
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [TESTPROB_ID](%5BRuntime-Parameters%5D-General#TESTPROB_ID)                                          |               0 |               0 |            None | test problem ID [0]<br />0: none<br />1: HYDRO blast wave [+MHD]<br />2: HYDRO acoustic wave<br />3: HYDRO Bondi accretion (+GRAVITY)<br />4: HYDRO cluster merger vs. Flash (+GRAVITY & PARTICLE)<br />5: HYDRO AGORA isolated galaxy (+GRAVITY & PARTICLE & STAR_FORMATION & GRACKLE)<br />6: HYDRO caustic wave<br />7: HYDRO spherical collapse (+GRAVITY & COMOVING)<br />8: HYDRO Kelvin Helmholtz instability<br />9: HYDRO Riemann problems [+MHD]<br />10: HYDRO jet(s)<br />11: HYDRO Plummer cloud(s) (+GRAVITY & PARTICLE)<br />12: HYDRO gravity (+GRAVITY)<br />13: HYDRO MHD Arnold-Beltrami-Childress (ABC) flow (+MHD)<br />14: HYDRO MHD Orszag-Tang vortex (+MHD)<br />15: HYDRO MHD linear wave (+MHD)<br />16: HYDRO Jeans instability (+GRAVITY) [+MHD]<br />17: HYDRO particle in equilibrium (+GRAVITY & PARTICLE)<br />19: HYDRO energy power spectrum<br />20: HYDRO MHD Cosmic Ray Soundwave<br />21: HYDRO MHD Cosmic Ray Shocktube<br />23: HYDRO MHD Cosmic Ray Diffusion<br />24: HYDRO Grackle Test (+SUPPORT_GRACKLE)<br />100: HYDRO CDM cosmological simulation (+GRAVITY & COMOVING & PARTICLE)<br />101: HYDRO Zeldovich pancake collapse (+GRAVITY & COMOVING & PARTICLE)<br />102: HYDRO Grackle comoving (+GRAVITY & COMOVING & GRACKLE )<br />1000: ELBDM external potential (+GRAVITY)<br />1001: ELBDM Jeans instability in the comoving frame (+GRAVITY, +COMOVING)<br />1002: ELBDM Jeans instability in the physical frame (+GRAVITY)<br />1003: ELBDM soliton merger (+GRAVITY)<br />1004: ELBDM self-similar halo (+GRAVITY, +COMOVING)<br />1005: ELBDM rotating vortex pair<br />1006: ELBDM vortex pair in linear motion<br />1007: ELBDM halo extracted from a large-scale structure simulation (+GRAVITY)<br />1008: ELBDM 1D Gaussian wave packet<br />1009: ELBDM large-scale structure simulation (+GRAVITY, +COMOVING)<br />1010: ELBDM plane wave<br />1011: ELBDM small wave perturbations on homogeneous background |
 
 # U
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [UNIT_D](%5BRuntime-Parameters%5D-Units#UNIT_D)                                                      |            -1.0 |            None |            None | mass density unit (<=0 -> set to UNIT_M/UNIT_L^3) [-1.0] |
 | [UNIT_L](%5BRuntime-Parameters%5D-Units#UNIT_L)                                                      |            -1.0 |            None |            None | length unit (<=0 -> set to UNIT_V*UNIT_T or (UNIT_M/UNIT_D)^(1/3)) [-1.0] |
 | [UNIT_M](%5BRuntime-Parameters%5D-Units#UNIT_M)                                                      |            -1.0 |            None |            None | mass unit (<=0 -> set to UNIT_D*UNIT_L^3) [-1.0] |
@@ -432,6 +451,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # Y
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
+
 | [YT_FIG_BASENAME](%5BRuntime-Parameters%5D-In-Situ-Python-Analysis#YT_FIG_BASENAME)                  |            None |            None |            None | figure basename [Fig] |
 | [YT_JUPYTER_USE_CONNECTION_FILE](%5BRuntime-Parameters%5D-In-Situ-Python-Analysis#YT_JUPYTER_USE_CONNECTION_FILE) |               0 |            None |            None | use user-provided connection file when using libyt Jupyter UI [0] |
 | [YT_SCRIPT](%5BRuntime-Parameters%5D-In-Situ-Python-Analysis#YT_SCRIPT)                              |            None |            None |            None | yt inline analysis script (do not include the ".py" file extension) |
