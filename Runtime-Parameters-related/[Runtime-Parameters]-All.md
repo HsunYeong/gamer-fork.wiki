@@ -13,6 +13,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 # Index
 [A](#A), [B](#B), [C](#C), [D](#D), [E](#E), [F](#F), [G](#G), [H](#H), [I](#I), [J](#J), [K](#K), [L](#L), [M](#M), [N](#N), [O](#O), [P](#P), [Q](#Q), [R](#R), [S](#S), [T](#T), [U](#U), [V](#V), [W](#W), [X](#X), [Y](#Y), [Z](#Z)
 
+<a name="A"></a>
 # A
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -29,12 +30,14 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [AUTO_REDUCE_MINMOD_MIN](%5BRuntime-Parameters%5D-Timestep#AUTO_REDUCE_MINMOD_MIN)                   |          1.0e-2 |             0.0 |            None | minimum allowed MINMOD_COEFF after consecutive failures [1.0e-2] ##HYDRO ONLY## |
 | [A_INIT](%5BRuntime-Parameters%5D-Cosmology#A_INIT)                                                  |            -1.0 | 2.22507386e-308 |            None | initial scale factor |
 
+<a name="B"></a>
 # B
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
 | [BOX_SIZE](%5BRuntime-Parameters%5D-General#BOX_SIZE)                                                |            -1.0 | 2.22507386e-308 |            None | box size along the longest side (in Mpc/h if COMOVING is adopted) |
 
+<a name="C"></a>
 # C
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -51,6 +54,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [CR_DIFF_PARA](%5BRuntime-Parameters%5D-Hydro#CR_DIFF_PARA)                                          |             0.0 |             0.0 |            None | cosmic-ray diffusion coefficients parallel/perpendicular to the |
 | [CR_DIFF_PERP](%5BRuntime-Parameters%5D-Hydro#CR_DIFF_PERP)                                          |             0.0 |             0.0 |            None | magnetic field [0.0] ##CR_DIFFUSION only## |
 
+<a name="D"></a>
 # D
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -75,6 +79,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [DT__SYNC_PARENT_LV](%5BRuntime-Parameters%5D-Timestep#DT__SYNC_PARENT_LV)                           |             0.1 |             0.0 |            None | dt criterion: allow dt to adjust by (1.0+DT__SYNC_PARENT) in order to synchronize with the parent level (for OPT__DT_LEVEL==3 only) [0.1] |
 | [DUAL_ENERGY_SWITCH](%5BRuntime-Parameters%5D-Hydro#DUAL_ENERGY_SWITCH)                              |          2.0e-2 |             0.0 |            None | apply dual-energy if E_int/E_kin < DUAL_ENERGY_SWITCH [2.0e-2] ##DUAL_ENERGY ONLY## |
 
+<a name="E"></a>
 # E
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -104,6 +109,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [EXT_POT_TABLE_NPOINT_Y](%5BRuntime-Parameters%5D-Gravity#EXT_POT_TABLE_NPOINT_Y)                    |              -1 |            None |            None | external potential table: table size (i.e., number of data points) along y |
 | [EXT_POT_TABLE_NPOINT_Z](%5BRuntime-Parameters%5D-Gravity#EXT_POT_TABLE_NPOINT_Z)                    |              -1 |            None |            None | external potential table: table size (i.e., number of data points) along z |
 
+<a name="F"></a>
 # F
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -123,6 +129,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [FLAG_RADIAL_CEN_Z](%5BRuntime-Parameters%5D-Refinement#FLAG_RADIAL_CEN_Z)                           |            -1.0 |            None |            None | z center coordinate for OPT__FLAG_RADIAL (<0=auto -> box center) [-1.0] |
 | [FLU_GPU_NPGROUP](%5BRuntime-Parameters%5D-GPU#FLU_GPU_NPGROUP)                                      |              -1 |            None |            None | number of patch groups sent into the CPU/GPU fluid solver (<=0=auto) [-1] |
 
+<a name="G"></a>
 # G
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -151,12 +158,14 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [GRACKLE_UV](%5BRuntime-Parameters%5D-Chemistry-and-Radiation#GRACKLE_UV)                            |               0 |            None |            None | map to "UVbackground" [0] |
 | [GRACKLE_VERBOSE](%5BRuntime-Parameters%5D-Chemistry-and-Radiation#GRACKLE_VERBOSE)                  |               1 |            None |            None | map to "grackle_verbose" [1] |
 
+<a name="H"></a>
 # H
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
 | [HUBBLE0](%5BRuntime-Parameters%5D-Cosmology#HUBBLE0)                                                |            -1.0 | 2.22507386e-308 |             1.0 | dimensionless Hubble parameter (currently only for converting ELBDM_MASS to code units) |
 
+<a name="I"></a>
 # I
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -168,6 +177,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [INT_OPP_SIGN_0TH_ORDER](%5BRuntime-Parameters%5D-Interpolation#INT_OPP_SIGN_0TH_ORDER)              |          Depend |          Depend |          Depend | switch to 0th-order interpolation if adjacent values change signs [HYDRO:1; ELBDM:0] |
 | [ISO_TEMP](%5BRuntime-Parameters%5D-Hydro#ISO_TEMP)                                                  |          Depend |          Depend |          Depend | isothermal temperature in kelvin ##EOS_ISOTHERMAL ONLY## |
 
+<a name="J"></a>
 # J
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -176,6 +186,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [JEANS_MIN_PRES_LEVEL](%5BRuntime-Parameters%5D-Hydro#JEANS_MIN_PRES_LEVEL)                          |              -1 |            None |        NLEVEL-1 | for JEANS_MIN_PRES; ensure Jeans length is resolved by JEANS_MIN_PRES_NCELL*dh[JEANS_MIN_PRES_LEVEL] (<0=auto -> MAX_LEVEL) [-1] |
 | [JEANS_MIN_PRES_NCELL](%5BRuntime-Parameters%5D-Hydro#JEANS_MIN_PRES_NCELL)                          |               4 |               1 |            None | for JEANS_MIN_PRES; see JEANS_MIN_PRES_LEVEL [4] |
 
+<a name="L"></a>
 # L
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -183,6 +194,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [LB_INPUT__PAR_WEIGHT](%5BRuntime-Parameters%5D-MPI-and-OpenMP#LB_INPUT__PAR_WEIGHT)                 |             0.0 |             0.0 |            None | load-balance weighting of one particle over one cell [0.0] |
 | [LB_INPUT__WLI_MAX](%5BRuntime-Parameters%5D-MPI-and-OpenMP#LB_INPUT__WLI_MAX)                       |             0.1 |             0.0 |            None | weighted-load-imbalance (WLI) threshold for redistributing all patches [0.1] |
 
+<a name="M"></a>
 # M
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -203,6 +215,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [MONO_MAX_ITER](%5BRuntime-Parameters%5D-Interpolation#MONO_MAX_ITER)                                |              10 |               0 |            None | maximum number of iterations to reduce INT_MONO_COEFF when interpolation fails (0=off) [10] |
 | [MU_NORM](%5BRuntime-Parameters%5D-Hydro#MU_NORM)                                                    |            -1.0 |            None |            None | normalization of MOLECULAR_WEIGHT (<0=m_H, 0=amu, >0=input manually) [-1.0] |
 
+<a name="N"></a>
 # N
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -212,6 +225,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [NX0_TOT_Y](%5BRuntime-Parameters%5D-General#NX0_TOT_Y)                                              |              -1 |             PS2 |            None | number of base-level cells along y |
 | [NX0_TOT_Z](%5BRuntime-Parameters%5D-General#NX0_TOT_Z)                                              |              -1 |             PS2 |            None | number of base-level cells along z |
 
+<a name="O"></a>
 # O
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -380,6 +394,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [OUTPUT_WALLTIME](%5BRuntime-Parameters%5D-Outputs#OUTPUT_WALLTIME)                                  |            -1.0 |            None |            None | output data every OUTPUT_WALLTIME walltime (<=0.0=off) [-1.0] |
 | [OUTPUT_WALLTIME_UNIT](%5BRuntime-Parameters%5D-Outputs#OUTPUT_WALLTIME_UNIT)                        |               0 |               0 |               3 | unit of OUTPUT_WALLTIME (0=second, 1=minute, 2=hour, 3=day) [0] |
 
+<a name="P"></a>
 # P
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -401,6 +416,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | PAR_TR_VEL_CORR                                                                                      |               0 |            None |            None | correct tracer particle velocities in regions of discontinuous flow [0] |
 | [POT_GPU_NPGROUP](%5BRuntime-Parameters%5D-GPU#POT_GPU_NPGROUP)                                      |              -1 |            None |            None | number of patch groups sent into the CPU/GPU Poisson solver (<=0=auto) [-1] |
 
+<a name="R"></a>
 # R
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -409,6 +425,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [REGRID_COUNT](%5BRuntime-Parameters%5D-Refinement#REGRID_COUNT)                                     |               4 |               1 |            None | refine every REGRID_COUNT sub-step [4] |
 | [RESTART_LOAD_NRANK](%5BRuntime-Parameters%5D-Initial-Conditions#RESTART_LOAD_NRANK)                 |               1 |               1 |            None | number of parallel I/O (i.e., number of MPI ranks) for restart [1] |
 
+<a name="S"></a>
 # S
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -432,12 +449,14 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [SRC_GPU_NPGROUP](%5BRuntime-Parameters%5D-GPU#SRC_GPU_NPGROUP)                                      |              -1 |            None |            None | number of patch groups sent into the CPU/GPU source-term solver (<=0=auto) [-1] |
 | [SRC_USER](%5BRuntime-Parameters%5D-Source-Terms#SRC_USER)                                           |               0 |            None |            None | user-defined source terms -> edit "Src_User.cpp" [0] |
 
+<a name="T"></a>
 # T
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
 | [TESTPROB_ID](%5BRuntime-Parameters%5D-General#TESTPROB_ID)                                          |               0 |               0 |            None | test problem ID [0]<br />0: none<br />1: HYDRO blast wave [+MHD]<br />2: HYDRO acoustic wave<br />3: HYDRO Bondi accretion (+GRAVITY)<br />4: HYDRO cluster merger vs. Flash (+GRAVITY & PARTICLE)<br />5: HYDRO AGORA isolated galaxy (+GRAVITY & PARTICLE & STAR_FORMATION & GRACKLE)<br />6: HYDRO caustic wave<br />7: HYDRO spherical collapse (+GRAVITY & COMOVING)<br />8: HYDRO Kelvin Helmholtz instability<br />9: HYDRO Riemann problems [+MHD]<br />10: HYDRO jet(s)<br />11: HYDRO Plummer cloud(s) (+GRAVITY & PARTICLE)<br />12: HYDRO gravity (+GRAVITY)<br />13: HYDRO MHD Arnold-Beltrami-Childress (ABC) flow (+MHD)<br />14: HYDRO MHD Orszag-Tang vortex (+MHD)<br />15: HYDRO MHD linear wave (+MHD)<br />16: HYDRO Jeans instability (+GRAVITY) [+MHD]<br />17: HYDRO particle in equilibrium (+GRAVITY & PARTICLE)<br />19: HYDRO energy power spectrum<br />20: HYDRO MHD Cosmic Ray Soundwave<br />21: HYDRO MHD Cosmic Ray Shocktube<br />23: HYDRO MHD Cosmic Ray Diffusion<br />24: HYDRO Grackle Test (+SUPPORT_GRACKLE)<br />100: HYDRO CDM cosmological simulation (+GRAVITY & COMOVING & PARTICLE)<br />101: HYDRO Zeldovich pancake collapse (+GRAVITY & COMOVING & PARTICLE)<br />102: HYDRO Grackle comoving (+GRAVITY & COMOVING & GRACKLE )<br />1000: ELBDM external potential (+GRAVITY)<br />1001: ELBDM Jeans instability in the comoving frame (+GRAVITY, +COMOVING)<br />1002: ELBDM Jeans instability in the physical frame (+GRAVITY)<br />1003: ELBDM soliton merger (+GRAVITY)<br />1004: ELBDM self-similar halo (+GRAVITY, +COMOVING)<br />1005: ELBDM rotating vortex pair<br />1006: ELBDM vortex pair in linear motion<br />1007: ELBDM halo extracted from a large-scale structure simulation (+GRAVITY)<br />1008: ELBDM 1D Gaussian wave packet<br />1009: ELBDM large-scale structure simulation (+GRAVITY, +COMOVING)<br />1010: ELBDM plane wave<br />1011: ELBDM small wave perturbations on homogeneous background |
 
+<a name="U"></a>
 # U
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -448,6 +467,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [UNIT_T](%5BRuntime-Parameters%5D-Units#UNIT_T)                                                      |            -1.0 |            None |            None | time unit (<=0 -> set to UNIT_L/UNIT_V) [-1.0] |
 | [UNIT_V](%5BRuntime-Parameters%5D-Units#UNIT_V)                                                      |            -1.0 |            None |            None | velocity unit (<=0 -> set to UNIT_L/UNIT_T) [-1.0] |
 
+<a name="Y"></a>
 # Y
 
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
