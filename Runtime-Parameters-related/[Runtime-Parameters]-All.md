@@ -484,4 +484,4 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 <br>
 
 ## Links
-* [Main page of Runtime Parameters](../Runtime-Parameters)
+* [[Main page of Runtime Parameters | Runtime Parameters]]
