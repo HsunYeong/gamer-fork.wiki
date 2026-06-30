@@ -1,10 +1,13 @@
 Parameters described on this page:
 [OMP_NTHREAD](#OMP_NTHREAD), &nbsp;
 [OPT__INIT_GRID_WITH_OMP](#OPT__INIT_GRID_WITH_OMP), &nbsp;
+[OPT__OVERLAP_MPI](#OPT__OVERLAP_MPI), &nbsp;
 [LB_INPUT__WLI_MAX](#LB_INPUT__WLI_MAX), &nbsp;
 [LB_INPUT__PAR_WEIGHT](#LB_INPUT__PAR_WEIGHT), &nbsp;
+[LB_N_REGRID](#LB_N_REGRID), &nbsp;
 [OPT__RECORD_LOAD_BALANCE](#OPT__RECORD_LOAD_BALANCE), &nbsp;
-[OPT__MINIMIZE_MPI_BARRIER](#OPT__MINIMIZE_MPI_BARRIER) &nbsp;
+[OPT__MINIMIZE_MPI_BARRIER](#OPT__MINIMIZE_MPI_BARRIER), &nbsp;
+[OPT__LB_EXCHANGE_FATHER](#OPT__LB_EXCHANGE_FATHER) &nbsp;
 
 
 Parameters below are shown in the format: &ensp; **`Name` &ensp; (Valid Values) &ensp; [Default Value]**
@@ -34,6 +37,17 @@ for example, the initial condition setup involves random numbers.
 Only applicable when enabling the compilation option
 [[--openmp | [Installation]-Option-List#--openmp]].
 
+<a name="OPT__OVERLAP_MPI"></a>
+* #### `OPT__OVERLAP_MPI` &ensp; (0=off, 1=on) &ensp; [0]
+    * **Description:**
+Whether or not to enable the overlapping MPI communication
+of CPU/GPU computation. **NOT SUPPORTED YET!!**
+    * **Restriction:**
+Only applicable when enabling the compilation option
+[[--overlap_mpi | [Installation]-Option-List#--overlap_mpi]], 
+[[--mpi | [Installation]-Option-List#--mpi]],
+[[--openmp | [Installation]-Option-List#--openmp]].
+
 <a name="LB_INPUT__WLI_MAX"></a>
 * #### `LB_INPUT__WLI_MAX` &ensp; (&#8805;0.0) &ensp; [0.1]
     * **Description:**
@@ -58,6 +72,14 @@ Only applicable when enabling the compilation options
 [[--mpi | [Installation]-Option-List#--mpi]] and
 [[--particle | [Installation]-Option-List#--particle]].
 
+<a name="LB_N_REGRID"></a>
+* #### `LB_N_REGRID` &ensp; (0=off, >0=on) &ensp; [1]
+    * **Description:**
+Redistribute patches on the refined level every LB_N_REGRID refinement.
+    * **Restriction:**
+Only applicable when enabling the compilation option
+[[--mpi | Installation:-Option-List#--mpi]].
+
 <a name="OPT__RECORD_LOAD_BALANCE"></a>
 * #### `OPT__RECORD_LOAD_BALANCE` &ensp; (0=off, 1=on) &ensp; [1]
     * **Description:**
@@ -80,6 +102,16 @@ set [[PAR_IMPROVE_ACC | [Runtime-Parameters]-Particles#PAR_IMPROVE_ACC]]=1.
 [[OPT__TIMING_BALANCE | [Runtime-Parameters]-Miscellaneous#OPT__TIMING_BALANCE]]
 must be disabled. In addition, it is currently recommended to disable
 [[AUTO_REDUCE_DT | [Runtime-Parameters]-Timestep#AUTO_REDUCE_DT]].
+
+<a name="OPT__LB_EXCHANGE_FATHER"></a>
+* #### `OPT__LB_EXCHANGE_FATHER` &ensp; (0=off, 1=on) &ensp; [0 usually, 1 for [[--ELBDM_SCHEME=HYBRID | [Installation]-Option-List#--elbdm_scheme]]]
+    * **Description:**
+Enables the exchange of all cells from all father patches during load balancing.
+    * **Restriction:**
+Only applicable when enabling the compilation option
+[[--mpi | [Installation]-Option-List#--mpi]].
+This option is mandatory for [[--ELBDM_SCHEME=HYBRID | [Installation]-Option-List#--elbdm_scheme]] 
+to ensure proper phase field matching.
 
 
 ## Remarks
